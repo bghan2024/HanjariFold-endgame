@@ -60,3 +60,14 @@ All users (including individuals, universities, institutes, or pharmaceutical co
 ## 👩‍💻 Developer Info
 * **Author:** Han Byeong-gu
 * **Email:** hanbyeonggu@gmail.com
+
+⚠️ [Crucial Notice] Third-Party Dependency (Phenix) License Clause
+While the CosmicDistiller script itself is licensed under the Apache License 2.0, the license for the underlying Phenix software suite invoked by this tool remains entirely separate.
+
+Please ensure you adhere to the Phenix Consortium license regulations:
+
+Academic/Non-profit Users: May request and utilize Phenix licenses free of charge.
+
+Commercial/For-profit Users (Biopharma, Startups, etc.): You MUST independently acquire a valid Phenix Commercial License to run this pipeline for commercial purposes. The author of this repository accepts no liability for any legal non-compliance regarding third-party software licensing.
+
+🌐 Official Phenix Licensing & Download: https://phenix-online.org/download/
