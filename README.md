@@ -60,3 +60,18 @@ phenix.python HanjariFold2_CosmicDistiller.py 내단백질구조.cif
 ## 👩‍💻 개발자 정보 (Developer Info)
 * **Author:** Han Byeong-gu
 * **Email:** hanbyeonggu@gmail.com
+
+⚠️ [중요 공지] 외부 종속 프로그램(Phenix) 라이선스 규정 안내
+본 CosmicDistiller 엔진은 구조 최적화 및 정밀화를 수행하는 과정에서 외부 학술 소프트웨어 패키지인 Phenix(Python 기반 툴킷)의 CLI 인터페이스를 호출하여 작동합니다.
+
+이에 따라 사용자분들께서는 다음 사항을 반드시 확인하시고 유의해 주시기 바랍니다.
+
+라이선스 분리 적용: 본 저장소의 코드는 Apache License 2.0으로 배포되므로 자유로운 상업적·학술적 이용이 가능하지만, 내부에 임베디드되어 호출되는 Phenix 프로그램 자체의 라이선스는 본 프로젝트와 완전히 별개입니다.
+
+Phenix 이용 권한 확인 필수: * 학술 및 비영리 연구자 (Academic/Non-profit): Phenix 컨소시엄 규정에 따라 무료 라이선스를 발급받아 제한 없이 사용할 수 있습니다.
+
+상업 및 영리 기업 (Commercial/For-profit): 제약회사, 바이오텍 등 영리 목적으로 본 툴을 구동하실 경우, 반드시 Phenix 상용 라이선스(Phenix Commercial License)를 별도로 취득하셔야 법적 불이익이 없습니다.
+
+면책 조항: 본 프로젝트의 개발자는 사용자가 외부 프로그램(Phenix)의 라이선스 규정을 위반하여 발생한 어떠한 법적 책임도 지지 않습니다. 구동 전 본인의 환경에 맞는 올바른 라이선스가 확보되었는지 확인하시기 바랍니다.
+
+🌐 Phenix 공식 라이선스 발급 및 안내처: https://phenix-online.org/download/
