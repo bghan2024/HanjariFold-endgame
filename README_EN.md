@@ -4,7 +4,7 @@
 
 `CosmicDistiller` is a highly efficient structure refinement software designed to resolve unnatural atomic clashes and backbone distortions in protein structures predicted by state-of-the-art AI systems like AlphaFold3, while rapidly introducing a hydration shell (water molecules).
 
-Designed with zero memory overhead, it prevents Out-Of-Memory (OOM) failures, allowing even normal laptops or basic lab computers to process giant macromolecular complex systems like **ribosomes in just a few seconds**.
+Designed with zero memory overhead, it prevents Out-Of-Memory (OOM) failures, allowing even normal laptops or basic lab computers to process giant macromolecular complex systems like **ribosomes in just a few *** seconds**.
 
 ---
 
